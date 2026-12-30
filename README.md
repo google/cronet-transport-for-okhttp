@@ -1,5 +1,21 @@
 # Cronet Transport for OkHttp and Retrofit
 
+> **Try our new library:
+> [HttpEngine Transport for OkHttp](https://github.com/google/okhttp-httpengine)**
+>
+> We encourage you to try out our new
+> [`okhttp-httpengine`](https://github.com/google/okhttp-httpengine) library
+> instead. It uses Android's built-in
+> [`HttpEngine`](https://developer.android.com/reference/android/net/http/HttpEngine)
+> platform API (powered by Cronet) directly — requiring no Cronet or Google Play
+> services dependency — with automatic fallback to standard OkHttp and
+> significantly better OkHttp compatibility using your existing `OkHttpClient`
+> configuration.
+>
+> See the
+> [comparison with `cronet-transport-for-okhttp`](https://github.com/google/okhttp-httpengine#comparison-with-cronet-transport-for-okhttp)
+> for details and requirements.
+
 This package allows OkHttp and Retrofit users to use
 [Cronet](https://developer.android.com/guide/topics/connectivity/cronet) as
 their transport layer, benefiting from features like QUIC/HTTP3 support and
